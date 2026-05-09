@@ -10,7 +10,7 @@
         public double Rating {  get; set; }
         public string[] Platform {  get; set; }
         public string[] Mode { get; set; }
-        public Boolean isOnline {  get; set; }
+        public bool isOnline {  get; set; }
         public int harga {  get; set; }
 
         public Game()
